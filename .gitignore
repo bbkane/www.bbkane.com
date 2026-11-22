@@ -1,6 +1,7 @@
 *.swp
 .DS_Store
 .jekyll-metadata
+/.obsidian/
+/public/
 _site/
 tmp*
-/public/

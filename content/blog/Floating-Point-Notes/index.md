@@ -78,8 +78,6 @@ IEEE 754 single precision:
 - [Float Exposed](https://float.exposed/b0x3f27)
 - [Floating Point Visually Explained](https://fabiensanglard.net/floating_point_visually_explained/)
 
-![image-20230124142725770](../../../../bkane_notes/floatingpoint.assets/image-20230124142725770.png)
-
 ### Operations
 
 Specifying bit exact operations improves portability of software - NOTE: see appendix
