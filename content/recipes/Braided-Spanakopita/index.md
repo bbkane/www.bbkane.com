@@ -26,8 +26,8 @@ date = 2026-04-04
 
 # Pictures
 
-![filling](index.assets/filling.jpg)
+![filling](assets/filling.jpg)
 
-![braiding](index.assets/braiding.jpg)
+![braiding](assets/braiding.jpg)
 
-![finished](index.assets/finished.jpg)
+![finished](assets/finished.jpg)

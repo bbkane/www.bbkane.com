@@ -21,7 +21,7 @@ This talk is REALLY GOOD. Taking some notes...
 
 13m - race conditions at isolation levels. The rest of the talk talks about different errors and how moving "up" an isolation level prevents the error
 
-![image-20250929075818025](index.assets/image-20250929075818025.png)
+![image-20250929075818025](assets/image-20250929075818025.png)
 
 13m10s - Read committed - default in Postgres, Oracle, SQL server
 
@@ -31,17 +31,17 @@ Dirty reads - one transaction reads data that another transaction has not yet co
 
 13m51s - Dirty writes
 
-![image-20250929074755746](index.assets/image-20250929074755746.png)
+![image-20250929074755746](assets/image-20250929074755746.png)
 
 If you have two transactions, A and B, and they both want to write their names to values x and y at the same time, the end result should be x=A,y=A or x=B,y=B . a mix of names is called a dirty write.
 
-![image-20250929074950018](index.assets/image-20250929074950018.png)
+![image-20250929074950018](assets/image-20250929074950018.png)
 
 Read committed prevents this.
 
 15m - Read skew can occur unde READ COMMITTED
 
- ![image-20250929075128294](index.assets/image-20250929075128294.png)
+ ![image-20250929075128294](assets/image-20250929075128294.png)
 
 If you have two accounts with balances of 500 each, and you start a transaction to transfer 100 from X to Y
 
@@ -52,7 +52,7 @@ Y + Y = 100
 
 16m - If another transaction reads X after the first operation, and Y after the second operation, they only see $900 total...
 
-![image-20250929075629055](index.assets/image-20250929075629055.png)
+![image-20250929075629055](assets/image-20250929075629055.png)
 
 16m50s- The backup sees different parts of the database at different points in time. Occurs under READ COMMITTED isolation.
 
@@ -70,15 +70,15 @@ Imagine a doctor oncall system. the constraint is there must be at least one doc
 
 19m36s - doctor swap transaction
 
-![image-20250929081802054](index.assets/image-20250929081802054.png)
+![image-20250929081802054](assets/image-20250929081802054.png)
 
 20m10s - even under snapshot isolation, we ended up with a database where the "must be at least one doctor oncall" constraint failed
 
-![image-20250929081943736](index.assets/image-20250929081943736.png)
+![image-20250929081943736](assets/image-20250929081943736.png)
 
 20m32s - This is because they both start with the same snapshot (where the constraint works), but update DIFFERENT values to fail the constraint.
 
-![image-20250929082049249](index.assets/image-20250929082049249.png)
+![image-20250929082049249](assets/image-20250929082049249.png)
 
 This is prevented by SERIALIZABLE isolation
 
@@ -86,11 +86,11 @@ This is prevented by SERIALIZABLE isolation
 
 2-Phase Locking (not the same as 2-Phase Commit) . Take a shared lock on all of the stuff that you've read. Hold that lock until the end of the transaction. Super slow, especially if a transaction reads all the rows - locks all the rows
 
-![image-20250929082352078](index.assets/image-20250929082352078.png)
+![image-20250929082352078](assets/image-20250929082352078.png)
 
 23m30s  - BoldDB (I think) implementation strategy - Literally serialize transactions. Only feasible if transaction is fast (ideally )
 
-![image-20250929082543542](index.assets/image-20250929082543542.png)
+![image-20250929082543542](assets/image-20250929082543542.png)
 
 25m40s - Serializable Snapshot Isolation. detect conflicts and abort. Postgres
 
@@ -100,7 +100,7 @@ Implement locks like 2PL, but don't block. "this write from this transaction con
 
 29m50s - Serializable transactions across services require slow protocols such as 2PC, 3PC.
 
-![image-20250929083224743](index.assets/image-20250929083224743.png)
+![image-20250929083224743](assets/image-20250929083224743.png)
 
 32m30s - Alternatives to serializability
 
@@ -110,12 +110,12 @@ Compensating transactions ( abort/rollback at application level). Saga pattern. 
 
 36m - user issues with implicit relationships (posting message to unfriended friend)
 
-![image-20250929084245653](index.assets/image-20250929084245653.png)
+![image-20250929084245653](assets/image-20250929084245653.png)
 
 37m30s - Can we do better than eventual consistency?
 
-![image-20250929084351189](index.assets/image-20250929084351189.png)
+![image-20250929084351189](assets/image-20250929084351189.png)
 
 Probably can't do serializability - too slow. "Causality" can be maintained without global coordination. "Consistent snapshot". Can we make causality effiecient?
 
-![image-20250929084545053](index.assets/image-20250929084545053.png)
+![image-20250929084545053](assets/image-20250929084545053.png)

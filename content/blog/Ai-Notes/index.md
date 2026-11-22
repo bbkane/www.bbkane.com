@@ -216,7 +216,7 @@ Can look into https://github.com/ShepAlderson/copilot-orchestra for "agent orche
 
 # Sat 2026-03-07 VS Code update notes
 
-![image-20260307162749732](./index.assets/image-20260307162749732.png)
+![image-20260307162749732](./assets/image-20260307162749732.png)
 
 Here's how to find the backgound agent...
 
@@ -228,7 +228,7 @@ Agent debug panel:
 
 Agent Plugins: https://code.visualstudio.com/updates/v1_110#_agent-plugins-experimental
 
-![image-20260307163225391](./index.assets/image-20260307163225391.png)
+![image-20260307163225391](./assets/image-20260307163225391.png)
 
 
 

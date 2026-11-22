@@ -25,7 +25,7 @@ Floating point representations are not necessarily unique - IEEE standard helps 
 - [Float Exposed](https://float.exposed/b0x3f27)
 - [Floating Point Visually Explained](https://fabiensanglard.net/floating_point_visually_explained/)
 
-![image-20230818091831749](index.assets/image-20230818091831749.png)
+![image-20230818091831749](assets/image-20230818091831749.png)
 
 ### Measuring errror:
 

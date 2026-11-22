@@ -26,8 +26,8 @@ Optional
 
 # Photos
 
-![Chinese-Sausage](./index.assets/Chinese-Sausage.jpg)
+![Chinese-Sausage](./assets/Chinese-Sausage.jpg)
 
-![Dashi-Poweder](./index.assets/Dashi-Poweder.jpg)
+![Dashi-Poweder](./assets/Dashi-Poweder.jpg)
 
 x

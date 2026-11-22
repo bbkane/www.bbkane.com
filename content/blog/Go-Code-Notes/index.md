@@ -200,7 +200,7 @@ I find `gopkgview` useful to see issues (or the lack thereof) with my package im
 
 
 
-![image-20250120202741319](./index.assets/image-20250120202741319.png)
+![image-20250120202741319](./assets/image-20250120202741319.png)
 
 I was going for a somewhat layered architecture here, and that's clearly visible:
 

@@ -214,7 +214,7 @@ No VS Code integration that I'm aware of.
 
 Install/Run/Uninstall pre-commit hooks that mimic CI. It's much faster to run these locally than to wait the minute or so for GitHub actions to run.
 
-![image-20240703114457438](index.assets/image-20240703114457438.png)
+![image-20240703114457438](assets/image-20240703114457438.png)
 
 MacOS Install
 
@@ -230,13 +230,13 @@ Run locally:
 
 No VS Code integration, but I do set my prompt so it warns me if it's available but not installed:
 
-![image-20260710063833951](index.assets/image-20260710063833951.png)
+![image-20260710063833951](assets/image-20260710063833951.png)
 
 ## Script demo GIFs with [VHS](https://github.com/charmbracelet/vhs)
 
 Script demo GIF creation! These really make my READMEs pop.
 
-![image-20240703114529437](index.assets/image-20240703114529437.png)
+![image-20240703114529437](assets/image-20240703114529437.png)
 
 MacOS Install:
 

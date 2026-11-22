@@ -16,7 +16,7 @@ date = 2024-11-28
 - Soak sticky rice in warm water for 30m
 - Remove rice from water and pan-fry with rest of ingredients, adding water as needed until rice is translucent on the outside, can still have some white on the inside
 
-![sticky-rice-before-turkey.jpg](./index.assets/sticky-rice-before-turkey.jpg)
+![sticky-rice-before-turkey.jpg](./assets/sticky-rice-before-turkey.jpg)
 
 - Stuff turkey cavity to brim
 - Bake turkey until cooked

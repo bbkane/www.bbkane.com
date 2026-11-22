@@ -39,6 +39,6 @@ Bottle it up!
 
 ## Pictures
 
-![Korean Chili Flakes](index.assets/chili_flakes.jpg)
+![Korean Chili Flakes](assets/chili_flakes.jpg)
 
-![chili-sauce](index.assets/chili-sauce.jpg)
+![chili-sauce](assets/chili-sauce.jpg)

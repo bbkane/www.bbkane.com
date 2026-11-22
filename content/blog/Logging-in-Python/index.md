@@ -18,7 +18,7 @@ I kept re-implementing slightly different logging setups, so now I keep one smal
 
 Level names are colored when the stream is a terminal (and `NO_COLOR` isn't set).
 
-![image-20250624050350282](./index.assets/image-20250624050350282.png)
+![image-20250624050350282](./assets/image-20250624050350282.png)
 
 ```python
 #!/usr/bin/env python3

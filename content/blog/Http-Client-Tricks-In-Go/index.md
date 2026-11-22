@@ -44,7 +44,7 @@ type RoundTripper interface {
 
 The default `http.Client` implements `RoundTripper`, and by default code just uses that. However, you can **nest** these to modify requests before they're sent and responses after they arrive.
 
-![image-20260513055629994](index.assets/image-20260513055629994.png)
+![image-20260513055629994](assets/image-20260513055629994.png)
 
 These things can be nested without limit as long as each `RoundTripper`'s implementation allows an innter `RoundTripper` to delegate to. 
 

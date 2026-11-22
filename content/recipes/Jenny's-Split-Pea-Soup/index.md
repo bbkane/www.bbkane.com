@@ -26,4 +26,4 @@ Very different from my mom's!
 
 # Photo
 
-![86942394918407293.jpg](./index.assets/86942394918407293.jpg.jpeg)
+![86942394918407293.jpg](./assets/86942394918407293.jpg.jpeg)

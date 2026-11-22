@@ -23,7 +23,7 @@ fls = λt. λf. f;
 test = λl. λm. λn. l m n;
 ```
 
-![image-20240503163917192](index.assets/image-20240503163917192.png)
+![image-20240503163917192](assets/image-20240503163917192.png)
 
 ```python
 and = λb. λc. b c fls;

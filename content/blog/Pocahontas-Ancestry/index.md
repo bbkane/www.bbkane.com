@@ -39,4 +39,4 @@ Other children within the XIV (fourteenth) generation may claim a one-in-8192 fr
 
 Photo of original doc:
 
-![](index.assets/pocahontis-lineage.jpg)
+![](assets/pocahontis-lineage.jpg)

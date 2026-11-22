@@ -11,11 +11,11 @@ I started with this Gemini prompt (in the slower thinking mode):
 
 It gave me this image:
 
-![image-20260417162322262](index.assets/image-20260417162322262.png)
+![image-20260417162322262](assets/image-20260417162322262.png)
 
 I then asked if it was poster resolution, and it said no, but it DID turn the orientation vertical
 
-![image-20260417163207999](index.assets/image-20260417163207999.png)
+![image-20260417163207999](assets/image-20260417163207999.png)
 
 I asked it to generate a larger version (my Mac app Preview showed 72 DPI, and Gemini said it needed 300 DPI). I asked for more info and it said:
 

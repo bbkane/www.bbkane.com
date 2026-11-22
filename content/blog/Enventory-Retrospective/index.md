@@ -65,7 +65,7 @@ $ tokei --compact
 
 ~360 commits over 1.75 years
 
-<img src="./index.assets/image-20251009212831560.png" alt="image-20251009212831560" style="zoom:60%;" />
+<img src="./assets/image-20251009212831560.png" alt="image-20251009212831560" style="zoom:60%;" />
 
 ## Active hours per week
 
@@ -73,13 +73,13 @@ Side project schedule: mornings, evenings, weekends
 
 Most commits around 5PM Sundays 🤷‍♂️
 
-![image-20251008215545080](./index.assets/image-20251008215545080.png)
+![image-20251008215545080](./assets/image-20251008215545080.png)
 
 # Architecture
 
 A "layered architecture" inspired by the [WTF Dial blog posts](https://www.gobeyond.dev/wtf-dial/)
 
-![image-20250120202741319](./index.assets/image-20250120202741319.png)
+![image-20250120202741319](./assets/image-20250120202741319.png)
 
 This is viewable in the import graph:
 
@@ -114,7 +114,7 @@ Other:
   - I picked the "subcommand subcommand verb flags" way inspired by [`azure-cli`](https://learn.microsoft.com/en-us/cli/azure/?view=azure-cli-latest)
 - Iterate on your app's CLI design (any subcommands, flags, etc) in a text file before coding it up to make sure everything is nicely  organized
 
-<img src="./index.assets/image-20251009215257929.png" alt="image-20251009215257929" style="zoom:50%;" />
+<img src="./assets/image-20251009215257929.png" alt="image-20251009215257929" style="zoom:50%;" />
 
 - 6 sections (used to group commands)
 - 19 commands total (so far)
@@ -503,13 +503,13 @@ func (q *Queries) EnvCreate(ctx context.Context, arg EnvCreateParams) (EnvCreate
 
 ## Generate [SQL Docs](https://github.com/bbkane/enventory/tree/master/dbdoc) with [tbls](https://github.com/k1LoW/tbls)
 
-![image-20251009223841419](./index.assets/image-20251009223841419.png)
+![image-20251009223841419](./assets/image-20251009223841419.png)
 
 # Misc
 
 ## OTEL Traces
 
-![image-20251010195212626](./index.assets/image-20251010195212626.png)
+![image-20251010195212626](./assets/image-20251010195212626.png)
 
 - tree view of calls
 - timestamps and span duration

@@ -29,7 +29,7 @@ date = 2025-01-25
 
 # Sesame Paste-based
 
-![Left - Sesame paste; Middle - Fermented bean curd; Right - Leek flower sauce](index.assets/sesame-paste-ingredients.png)
+![Left - Sesame paste; Middle - Fermented bean curd; Right - Leek flower sauce](assets/sesame-paste-ingredients.png)
 
 (Left - Sesame paste; Middle - Fermented bean curd; Right - Leek flower sauce)
 

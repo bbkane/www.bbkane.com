@@ -105,7 +105,7 @@ Sources:
 
 not in Homebrew and I get this message:
 
-![image-20231220155414753](index.assets/image-20231220155414753.png)
+![image-20231220155414753](assets/image-20231220155414753.png)
 
 So... I'm scared of this app.
 

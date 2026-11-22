@@ -19,5 +19,5 @@ NOTE: Jenny eyeballs these ingredients, these are just estimates
 
 # Images
 
-![Soy Paste](index.assets/Soy Paste.png)
+![Soy Paste](assets/Soy Paste.png)
 

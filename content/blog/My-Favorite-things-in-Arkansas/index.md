@@ -17,13 +17,13 @@ Great steak
 
 BBQ / Soul Food!
 
-![BBQ with Jenny and JJ](./index.assets/PXL_20231208_180123936.jpg)
+![BBQ with Jenny and JJ](./assets/PXL_20231208_180123936.jpg)
 
 ### [Corky's Ribs & BBQ](https://goo.gl/maps/VNqdW3eydJn3Xu4B9)
 
 Love the dry ribs with extra dry rub
 
-![Jenny leaning over Corky's ribs](index.assets/PXL_20231205_181729981.jpg)
+![Jenny leaning over Corky's ribs](assets/PXL_20231205_181729981.jpg)
 
 ### [Eat My Catfish](https://goo.gl/maps/xxWbY7hpyLuiMTMc8)
 
@@ -41,13 +41,13 @@ Generic Southwest Burrito place that I really crave at times for some reason. I 
 
 I really like the Pollo Tropical!
 
-![Plate of Pollo Tropical](index.assets/PXL_20231205_030341345.jpg)
+![Plate of Pollo Tropical](assets/PXL_20231205_030341345.jpg)
 
 ### [Vinos](https://vinosbrewpub.com/)
 
 I don't drink, but I love the pizza and calzones here!
 
-![Mushroom, Sausage, and Muffaletta Salad calzone](index.assets/PXL_20231207_175738047.jpg)
+![Mushroom, Sausage, and Muffaletta Salad calzone](assets/PXL_20231207_175738047.jpg)
 
 ### [Gus's Fried Chicken](https://www.gusfriedchicken.com/)
 

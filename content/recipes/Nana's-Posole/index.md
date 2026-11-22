@@ -63,6 +63,6 @@ To mix in the soup when served
 
 # Photos
 
-![pasole](./index.assets/pasole.jpg)
+![pasole](./assets/pasole.jpg)
 
-![pasole garnishments](./index.assets/pasole-garnishments.jpg)
+![pasole garnishments](./assets/pasole-garnishments.jpg)

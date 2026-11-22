@@ -81,7 +81,7 @@ https://github.com/ospfranco/sol
 
 The repo looks odd like the author doesn't care about repo hygiene
 
-![image-20240219063958385](index.assets/image-20240219063958385.png)
+![image-20240219063958385](assets/image-20240219063958385.png)
 
 ## Spotlight Search - NO
 
@@ -101,13 +101,13 @@ https://ueli.app/#/features
 
 Can't search Firefox bookmarks?
 
-![image-20240219065403704](index.assets/image-20240219065403704.png)
+![image-20240219065403704](assets/image-20240219065403704.png)
 
 ---
 
 Can't choose Wezterm for shell:
 
-![image-20240219065449687](index.assets/image-20240219065449687.png)
+![image-20240219065449687](assets/image-20240219065449687.png)
 
 ---
 

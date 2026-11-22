@@ -28,7 +28,7 @@ date = 2026-02-13
 
 # Photos
 
-![uncooked casserole](index.assets/uncooked.jpg)
+![uncooked casserole](assets/uncooked.jpg)
 
-![cooked casserole](index.assets/cooked.jpg)
+![cooked casserole](assets/cooked.jpg)
 

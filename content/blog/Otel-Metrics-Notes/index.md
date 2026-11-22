@@ -353,7 +353,7 @@ go run .
 
 Head to the metrics tab, and run a query. I like to use "Auto" and click the values in the sidebar to form my graph:
 
-![image-20250601070439889](./index.assets/image-20250601070439889.png)
+![image-20250601070439889](./assets/image-20250601070439889.png)
 
 In this screenshot, I:
 

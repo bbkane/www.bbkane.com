@@ -12,4 +12,4 @@ This works for either white rice or brown rice.
 - Fill the cooker up to the line of the number of cups.
 - Start cooking.
 
-![image-20240701091558476](./index.assets/image-20240701091558476.png)
+![image-20240701091558476](./assets/image-20240701091558476.png)

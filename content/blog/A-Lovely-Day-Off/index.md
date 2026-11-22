@@ -50,19 +50,19 @@ And finally hiked to Chrissy Fields!
 
 # The Hike On Strava
 
-![image-20260111083810236](./index.assets/image-20260111083810236.png)
+![image-20260111083810236](./assets/image-20260111083810236.png)
 
 # The Waymo
 
 I took a Waymo back to Sutra Baths - first time trying that so it was unnerving at first (though I hammed it up for this photo :D)
 
-![waymo](./index.assets/waymo.jpg)
+![waymo](./assets/waymo.jpg)
 
 # The Burrito
 
 Finally, I stopped at a Super Taqueria for a burrito before showering and spending my evening with my family.
 
-![burrito](./index.assets/burrito.jpg)
+![burrito](./assets/burrito.jpg)
 
 # Conclusion
 
